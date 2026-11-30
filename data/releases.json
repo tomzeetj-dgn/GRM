@@ -2,6 +2,24 @@
   "playlist": "6wUsUm9h600yQjbU3Xoy1B",
   "items": [
     {
+      "album": "2gkRB2Y5MIFB0ri8iARKv3",
+      "type": "Album",
+      "title": "Apoteka",
+      "artists": "L. A. F.",
+      "year": "2026",
+      "coverId": "5743d8d072cf473301cafb39",
+      "cover": "assets/img/releases/l-a-f-apoteka.jpg",
+      "tracks": [
+        "0pPqv0U7QtlreuQylMabRl",
+        "53O9sg23m2iwfiC5F1twnC",
+        "54PMoOxS8BLC8x5QTbe3pG",
+        "5Uwd4dtMaUSkCFzIb385ez",
+        "518WRfLUxg1ClzKMVb0BPp",
+        "4WQ99TL8BsC1ecVqOXw6ia",
+        "1fuJNbLXznbFruZYPuAU9b"
+      ]
+    },
+    {
       "album": "02YwIu99m6tP5N0n0TCqoK",
       "type": "Single",
       "title": "Jedan Dan",
