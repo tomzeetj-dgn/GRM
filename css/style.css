@@ -5643,3 +5643,19 @@ html[lang^="sr"] .legal__doc[data-legal-lang="en"]{display:none}
 .liveroom-availability__hours span:nth-child(13){top:85.714286%}
 .liveroom-availability__hours span:nth-child(14){top:92.857143%}
 .liveroom-availability__hours span:nth-child(15){top:100.000000%}
+
+/* Other weeks: the today column has no TODAY tag, so show its weekday name
+   (the day-row span rules above are meant for the hidden TIME label only). */
+.liveroom-availability.is-off-current .liveroom-availability__days b.is-today {
+  flex-direction: row !important;
+  line-height: 1.65 !important;
+  padding-top: 0 !important;
+  font-weight: 500 !important;
+}
+.liveroom-availability.is-off-current .liveroom-availability__days b.is-today > span {
+  display: inline !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  color: inherit !important;
+  font-weight: inherit !important;
+}
